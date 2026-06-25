@@ -63,7 +63,7 @@ The environment is built from three open‑source pieces working together:
 | `requirements.txt` | Python dependencies for the MCP server (`httpx`, `python-dotenv`, `mcp`). |
 | `.continue/agents/new-config.yaml` | Continue agent config — declares the Ollama model and assistant rules. |
 | `.continue/mcpServers/docker-based-mcpServer.yaml` | MCP server definition for the **Docker‑based** option. |
-| `.continue/mcpServers/new-mcp-server.yaml` | MCP server definition for the **local Python** option. |
+| `.continue/mcpServers/non-docker-mcp-server.yaml` | MCP server definition for the **local Python** option. |
 
 ---
 
@@ -106,7 +106,7 @@ Copy the `agents` and `mcpServers` folders from this repository into your local 
 │   └── new-config.yaml
 └── mcpServers/
     ├── docker-based-mcpServer.yaml
-    └── new-mcp-server.yaml
+    └── non-docker-mcp-server.yaml
 ```
 
 <!-- IMAGE PLACEHOLDER: VS Code Explorer showing the .continue folder structure with agents/ and mcpServers/ -->
@@ -159,7 +159,7 @@ Run the MCP server directly from this repo instead of Docker.
    pip install -r requirements.txt
    ```
 
-2. Open `.continue/mcpServers/new-mcp-server.yaml` and set the paths and your Tavily API key:
+2. Open `.continue/mcpServers/non-docker-mcp-server.yaml` and set the paths and your Tavily API key:
 
    ```yaml
    name: New MCP server
